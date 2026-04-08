@@ -1,0 +1,12 @@
+2026-04-08 20:49:19,490 - INFO - Starting login test
+2026-04-08 20:49:20,707 - INFO - Adding item to cart
+2026-04-08 20:49:20,896 - INFO - Validating cart page
+2026-04-08 20:49:20,911 - INFO - Validating Go to cart
+2026-04-08 20:49:26,602 - INFO - Starting login test
+2026-04-08 20:49:28,500 - INFO - Adding item to cart
+2026-04-08 20:49:28,832 - INFO - Removing item from cart
+2026-04-08 20:49:34,383 - INFO - Starting login test
+2026-04-08 20:49:35,538 - INFO - Adding item to cart
+2026-04-08 20:49:35,864 - INFO - Validating checkout
+2026-04-08 20:49:41,578 - INFO - Starting login test
+2026-04-08 20:49:42,823 - INFO - Verifying successful login
